@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Sovereign",
+      "hasCanvas": false,
+      "bodyTextLen": 32,
+      "bodyTextHash": "246a98302455ff8670f6966de72dffd057797b5e2cf25a4f69f733156178fc0e",
+      "bodyTextPrefix": "SOVEREIGN Meridian CLICK TO SKIP",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Sovereign",
+      "hasCanvas": false,
+      "bodyTextLen": 32,
+      "bodyTextHash": "246a98302455ff8670f6966de72dffd057797b5e2cf25a4f69f733156178fc0e",
+      "bodyTextPrefix": "SOVEREIGN Meridian CLICK TO SKIP",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
